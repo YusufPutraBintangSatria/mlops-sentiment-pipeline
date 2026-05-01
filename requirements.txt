@@ -1,0 +1,6 @@
+tfx==1.15.0
+tensorflow==2.15.0
+tensorflow-transform==1.15.0
+tensorflow-model-analysis==0.46.0
+tensorflow-data-validation==1.15.1
+apache-beam==2.53.0
